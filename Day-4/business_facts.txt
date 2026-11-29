@@ -1,0 +1,41 @@
+VOYAGEMIND AI - BUSINESS KNOWLEDGE BASE
+
+1. VoyageMind AI is a fictional AI-powered travel agency.
+
+2. The business tagline is "Explore Smarter. Travel Better."
+
+3. Goa Explorer costs Rs 12,999 per person and lasts 4 days.
+
+4. Kerala Escape costs Rs 18,999 per person and lasts 5 days.
+
+5. Manali Adventure costs Rs 21,999 per person and lasts 6 days.
+
+6. Jaipur Heritage costs Rs 9,999 per person and lasts 3 days.
+
+7. Dubai Discovery costs Rs 49,999 per person and lasts 5 days.
+
+8. Dubai Discovery is the international package in the current catalogue.
+
+9. Jaipur Heritage is the only current package priced below Rs 10,000 per person.
+
+10. Total package cost is calculated by multiplying the package price by the number of travellers.
+
+11. Every booking request requires the customer name, package name, traveller count and travel date.
+
+12. The number of travellers must be a positive integer.
+
+13. Booking requests with past travel dates are not accepted.
+
+14. Customer approval is required before saving a booking request.
+
+15. Booking requests are stored in the VoyageMind AI Bookings Google Sheet.
+
+16. Newly saved booking requests have Pending Approval status.
+
+17. Actual bookings require verification and approval from the travel consultant or business owner.
+
+18. Package seat availability is simulated for educational purposes and does not represent real travel inventory.
+
+19. Hotel inclusions, flight inclusions, itinerary customization and cancellation policies must be verified with the travel consultant.
+
+20. VoyageMind AI supports friendly customer communication in English and Telugu.
