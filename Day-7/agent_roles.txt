@@ -1,0 +1,16 @@
+VOYAGEMIND AI – THREE AGENT ROLES
+
+1. Marketing Agent:
+Attract potential customers by creating travel promotions, package advertisements, social media content and campaign ideas.
+
+2. Sales & Support Agent:
+Interact with customers, answer travel enquiries, recommend packages, calculate prices and prepare validated booking requests.
+
+3. Operations Agent:
+Process owner-approved booking requests, maintain booking records and coordinate verified travel arrangements.
+
+SUPERVISOR:
+Coordinate the three agents and route customer requests to the appropriate agent.
+
+HUMAN OWNER:
+Review and approve sensitive business actions before execution.
