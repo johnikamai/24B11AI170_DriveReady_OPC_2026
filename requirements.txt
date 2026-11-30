@@ -5,3 +5,10 @@ langchain-groq
 gspread
 pydantic
 google-auth
+langgraph
+chromadb
+pymupdf
+sentence-transformers
+faiss-cpu
+numpy
+groq
