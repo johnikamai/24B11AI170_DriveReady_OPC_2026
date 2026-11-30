@@ -1,0 +1,35 @@
+VOYAGEMIND AI - HUMAN-IN-THE-LOOP REQUIREMENTS
+
+The business owner must approve the following actions:
+
+1. Final travel booking confirmation.
+2. Actual flight and hotel reservations.
+3. Payment collection.
+4. Booking cancellation.
+5. Refund processing.
+6. Special discounts.
+7. Customized itinerary approval.
+8. Changes to package prices.
+9. Changes to confirmed travel dates.
+10. Sharing customer information with external vendors.
+
+Actions that do not require owner approval:
+
+1. Answering FAQs.
+2. Displaying package prices.
+3. Calculating total costs.
+4. Checking simulated availability.
+5. Collecting customer requirements.
+6. Preparing draft booking requests.
+
+WORKFLOW:
+
+Customer Request
+    -> Intent Classification
+    -> FAQ / Booking / Other
+    -> Prepare Booking Details
+    -> Customer Approval
+    -> Owner Approval
+    -> Execute Approved Action
+
+Owner approval enforcement will be implemented in Day 7.

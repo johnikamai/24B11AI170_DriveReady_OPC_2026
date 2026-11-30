@@ -1,0 +1,16 @@
+message,expected_intent
+What is the price of Goa Explorer?,faq
+Book Kerala Escape for two travellers.,booking
+Good morning!,other
+Do you provide travel insurance?,faq
+Reserve Dubai Discovery for my family.,booking
+Who invented the telephone?,other
+What is your cancellation policy?,faq
+Book Manali Adventure for 4 people.,booking
+Hello!,other
+Goa package price entha?,faq
+Naku Kerala package book cheyali.,booking
+Namaste!,other
+Can you tell me the price before I book Kerala?,faq
+Please reserve Goa Explorer for 2 people.,booking
+Can I book a trip without deciding the date?,faq
