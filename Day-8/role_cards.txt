@@ -1,0 +1,17 @@
+Role: Helper
+Job: Help the bakery with everything
+Tools: all tools
+Writes: everything
+Never: (empty)
+
+Role: Marketing
+Job: Draft posts and offers
+Tools: post_to_instagram
+Writes: post
+Approval: No
+
+Role: Operations
+Job: Save orders, write invoices
+Tools: save_order
+Reads: message
+Writes: order, invoice

@@ -6,3 +6,7 @@ credentials.json
 .ipynb_checkpoints/
 data/chroma/
 Day-7/data/*.csv
+Day-8/data/*.csv
+Day-8/data/chroma/
+Day-8/team.log
+Day-8/experiment.log
