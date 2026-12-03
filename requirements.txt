@@ -12,3 +12,5 @@ sentence-transformers
 faiss-cpu
 numpy
 groq
+python-telegram-bot
+gspread

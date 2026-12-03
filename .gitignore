@@ -10,3 +10,13 @@ Day-8/data/*.csv
 Day-8/data/chroma/
 Day-8/team.log
 Day-8/experiment.log
+.env
+credentials.json
+Day-8/credentials.json
+team.log
+Day-8/team.log
+Day-8/data/*.csv
+Day-8/data/chroma/
+.venv/
+__pycache__/
+*.pyc
